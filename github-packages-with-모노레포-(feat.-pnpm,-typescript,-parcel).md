@@ -39,7 +39,7 @@ pnpm init
   "packageManager": "pnpm@8.15.7",
   "repository": {
     "type": "git",
-    "url": "https://github.com/imasdev/fms-fe-core-modules.git"
+    "url": "repository_url"
   },
   "publishConfig": {
     "@scope:registry": "https://npm.pkg.github.com"
@@ -123,7 +123,7 @@ packages:
     "files": ["dist"],
     "sideEffects": false,
     "keywords": [],
-    "author": "imasdev",
+    "author": "",
     "license": "ISC",
     "script": {
       "build": "parcel build 'packages/*' --no-cache"
